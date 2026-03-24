@@ -1,0 +1,14 @@
+.list {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.character-card {
+    width: 350px;
+    height: 350px;
+    border: solid yellow 1px;
+    align-content: center;
+}
